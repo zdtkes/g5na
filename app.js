@@ -1,11 +1,11 @@
 /* =========================================================
-   115上 翰林國小六年級自然科學 段考自主練習平台
+   115上 翰林國小五年級自然科學 段考自主練習平台
    Vanilla JS App — iPad Touch-First + localStorage Progress
    ========================================================= */
 (function () {
   "use strict";
 
-  const STORAGE_KEY = "hanlin_g6s1_science_u3_4_progress_v1";
+  const STORAGE_KEY = "hanlin_g5s1_science_u3_4_progress_v1";
   const DAILY_GOAL = 20;
   const MARKERS = ["①", "②", "③", "④", "⑤"];
 
