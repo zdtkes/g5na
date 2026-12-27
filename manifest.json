@@ -1,0 +1,10 @@
+{
+  "name": "六年級自然科學段考自主練習平台",
+  "short_name": "自然段考複習",
+  "description": "115上翰林國小六年級自然科學（第七冊・第3～4單元）iPad自主練習與進度查看平台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#2E7D52",
+  "lang": "zh-Hant-TW"
+}
